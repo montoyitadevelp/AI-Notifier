@@ -1,0 +1,7 @@
+langgraph
+langchain-community
+python-dotenv
+gradio
+requests
+langchain-google-genai
+ipython
